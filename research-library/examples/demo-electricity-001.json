@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "demo-electricity-001",
+  "date": "2026-12-01",
+  "category_id": "physics_electricity",
+  "title": "動作確認用：電荷と電気力",
+  "concept_ids": [
+    "charge",
+    "coulomb_force",
+    "action_reaction"
+  ],
+  "sections": [
+    {
+      "id": "observation",
+      "title": "観察から力の概念へ",
+      "text": "同符号の電荷は反発し、異符号の電荷は引き合う。力はそれぞれの電荷に作用する。二つの力は別々の物体に作用するため、一つの物体上で打ち消し合うわけではない。",
+      "figure_ids": [
+        "repulsion"
+      ]
+    },
+    {
+      "id": "formula",
+      "title": "距離と力の大きさ",
+      "text": "真空中の静止した点電荷について F = k |q₁q₂| / r²。電荷を固定して中心間距離を2倍にすると力は1/4になる。k = 1/(4πε₀)。"
+    }
+  ],
+  "figures": [
+    {
+      "id": "repulsion",
+      "title": "同符号の電荷の反発",
+      "caption": "矢印は各電荷が他方から受ける力。大きさは等しく、向きは逆。円は点電荷の位置を示す記号であり、実際の半径を示さない。",
+      "alt": "二つの正電荷から外向きに同じ長さの力の矢印",
+      "type": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 230\"><rect width=\"600\" height=\"230\" fill=\"white\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#244f78\"/></marker></defs><circle cx=\"210\" cy=\"100\" r=\"28\" fill=\"#bc3939\"/><circle cx=\"390\" cy=\"100\" r=\"28\" fill=\"#bc3939\"/><g fill=\"white\" font-size=\"27\" text-anchor=\"middle\"><text x=\"210\" y=\"109\">+</text><text x=\"390\" y=\"109\">+</text></g><g stroke=\"#244f78\" stroke-width=\"4\" marker-end=\"url(#a)\"><line x1=\"210\" y1=\"100\" x2=\"95\" y2=\"100\"/><line x1=\"390\" y1=\"100\" x2=\"505\" y2=\"100\"/></g><g fill=\"#17334c\" font-size=\"17\" text-anchor=\"middle\"><text x=\"120\" y=\"75\">F₁₂</text><text x=\"480\" y=\"75\">F₂₁</text><text x=\"300\" y=\"191\">中心間距離 r</text></g><g stroke=\"#687889\" stroke-width=\"1.5\"><line x1=\"210\" y1=\"137\" x2=\"210\" y2=\"170\"/><line x1=\"390\" y1=\"137\" x2=\"390\" y2=\"170\"/><line x1=\"210\" y1=\"160\" x2=\"390\" y2=\"160\"/></g></svg>",
+      "assumptions": "真空中の静止点電荷、外部電場なし",
+      "concept_ids": [
+        "coulomb_force",
+        "action_reaction"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "question": "距離が3倍になると力は何倍か。",
+      "answer": "1/9倍"
+    }
+  ],
+  "sources": [],
+  "candidates": [
+    {
+      "id": "demo-candidate-001",
+      "title": "作用反作用を示す図",
+      "action": "add",
+      "target_hint": "electricity-situation-diagrams.js（比較対象候補・未確認）",
+      "rationale": "二つの力が異なる物体に作用することを明示する。",
+      "figure_ids": [
+        "repulsion"
+      ],
+      "section_ids": [
+        "observation"
+      ]
+    }
+  ]
+}
